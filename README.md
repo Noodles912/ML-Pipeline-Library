@@ -383,10 +383,6 @@ For questions or issues:
 
 This project is provided for educational purposes.
 
-## � License
-
-This project is provided for educational purposes.
-
 ## 🙏 Acknowledgments
 
 Built with modern C++ practices using CMake for cross-platform support. Designed to be modular, extensible, and production-ready.
